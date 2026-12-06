@@ -1,0 +1,17 @@
+{
+  "name": "titles-hamza",
+  "owner": {
+    "name": "Hamza"
+  },
+  "metadata": {
+    "description": "17 animated title motions for vertical videos, applied by Claude with one command."
+  },
+  "plugins": [
+    {
+      "name": "titles-hamza",
+      "source": "./plugins/titles-hamza",
+      "description": "Type /title <motion> with your video and your words, get the animated title rendered (Remotion).",
+      "version": "1.0.0"
+    }
+  ]
+}

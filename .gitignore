@@ -1,0 +1,9 @@
+node_modules/
+/node_modules
+_renders/
+plugins/titles-hamza/engine/public/
+plugins/titles-hamza/engine/work/
+plugins/titles-hamza/engine/out/
+.vercel/
+site/.vercel/
+plugins/titles-hamza/engine/package-lock.json

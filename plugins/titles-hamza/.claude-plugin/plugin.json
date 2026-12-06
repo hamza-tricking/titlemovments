@@ -1,0 +1,12 @@
+{
+  "name": "titles-hamza",
+  "version": "1.0.0",
+  "description": "17 animated title motions (dot hop, rollout, slingshot, orbit ring, sticker stack, pixel rain...) for vertical videos. Type /title <motion> with your video and Claude renders it.",
+  "author": {
+    "name": "Hamza"
+  },
+  "homepage": "https://titles-hamza.vercel.app",
+  "repository": "https://github.com/hamza-tricking/titlemovments",
+  "license": "MIT",
+  "keywords": ["video", "titles", "text animation", "remotion", "reels", "tiktok"]
+}
